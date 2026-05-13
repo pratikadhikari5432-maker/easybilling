@@ -6,6 +6,7 @@ import AuthPage from './components/auth/AuthPage';
 import DashboardLayout from './components/layout/DashboardLayout';
 import Overview from './components/dashboard/Overview';
 import InvoiceGenerator from './components/tools/InvoiceGenerator';
+import InvoiceList from './components/tools/InvoiceList';
 import LogoMaker from './components/tools/LogoMaker';
 import AdCopyGenerator from './components/tools/AdCopyGenerator';
 import WhatsAppAutoReply from './components/tools/WhatsAppAutoReply';
@@ -98,6 +99,7 @@ export default function App() {
       case 'inventory': return <InventoryManager ownerId={ownerId} />;
       case 'customers': return <CustomerManager ownerId={ownerId} />;
       case 'invoice': return <InvoiceGenerator ownerId={ownerId} />;
+      case 'invoice-list': return <InvoiceList ownerId={ownerId} />;
       case 'logo': return <LogoMaker ownerId={ownerId} />;
       case 'adcopy': return <AdCopyGenerator ownerId={ownerId} />;
       case 'whatsapp': return <WhatsAppAutoReply ownerId={ownerId} />;
